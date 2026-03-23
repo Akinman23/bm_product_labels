@@ -12,3 +12,5 @@ bm_labels.select_label = Выберите бирку
 bm_labels.no_label = Без бирки
 bm_labels.selected_label = Выбранная бирка
 bm_labels.image_hint = Рекомендуем квадратное изображение, минимум 200×200px
+bm_labels.personalisation = Персонализация
+bm_labels.remove_label = Убрать бирку

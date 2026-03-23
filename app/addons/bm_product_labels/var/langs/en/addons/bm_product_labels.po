@@ -12,3 +12,5 @@ bm_labels.select_label = Select a label
 bm_labels.no_label = No label
 bm_labels.selected_label = Selected label
 bm_labels.image_hint = Recommended: square image, at least 200×200px
+bm_labels.personalisation = Personalisation
+bm_labels.remove_label = Remove label
