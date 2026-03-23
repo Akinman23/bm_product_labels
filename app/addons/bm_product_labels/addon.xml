@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<addon scheme="3.0">
+    <id>bm_product_labels</id>
+    <version>1.0</version>
+    <priority>100</priority>
+    <position>0</position>
+    <status>active</status>
+    <name>
+        <en>Product Labels (Бирки)</en>
+        <ru>Бирки товаров</ru>
+    </name>
+    <description>
+        <en>Allows admin to manage product labels (tags) and attach them to products. Customers can select a label when purchasing.</en>
+        <ru>Позволяет администратору управлять бирками товаров и прикреплять их к продуктам. Покупатели могут выбрать бирку при покупке.</ru>
+    </description>
+    <authors>
+        <author>
+            <name>Developer</name>
+            <email>dev@example.com</email>
+        </author>
+    </authors>
+    <install_events>
+        <install_event><name>install_tables</name></install_event>
+    </install_events>
+    <uninstall_events>
+        <uninstall_event><name>drop_tables</name></uninstall_event>
+    </uninstall_events>
+</addon>
