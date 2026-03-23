@@ -1,0 +1,14 @@
+bm_labels.manage_labels = Product Labels
+bm_labels.add_label = Add label
+bm_labels.edit_label = Edit label
+bm_labels.material = Material
+bm_labels.shape = Shape
+bm_labels.length = Length
+bm_labels.width = Width
+bm_labels.dimensions = Dimensions (mm)
+bm_labels.allow_labels = Allow labels
+bm_labels.allow_labels_hint = Customers can select a label for this product
+bm_labels.select_label = Select a label
+bm_labels.no_label = No label
+bm_labels.selected_label = Selected label
+bm_labels.image_hint = Recommended: square image, at least 200×200px
